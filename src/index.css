@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500&display=swap');
+
+:root {
+  --forest: #2d4a2d;
+  --forest-light: #3d6b3d;
+  --earth: #8b6914;
+  --earth-light: #c49a28;
+  --cream: #f5f0e8;
+  --bark: #4a3728;
+  --mist: #e8ede8;
+  --text-dark: #1a2e1a;
+  --text-mid: #4a5e4a;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--cream);
+  color: var(--text-dark);
+  font-family: 'Inter', sans-serif;
+}
+
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--mist);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--forest);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--forest-light);
+}
